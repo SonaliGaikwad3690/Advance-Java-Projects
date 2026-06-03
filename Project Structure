@@ -1,0 +1,18 @@
+com.leavemanagement
+
+├── controller
+│     ├── EmployeeController.java
+│     └── AdminController.java
+│
+├── entity
+│     ├── Employee.java
+│     └── LeaveRequest.java
+│
+├── repository
+│     ├── EmployeeRepository.java
+│     └── LeaveRepository.java
+│
+├── service
+│     └── LeaveService.java
+│
+└── LeaveManagementApplication.java
