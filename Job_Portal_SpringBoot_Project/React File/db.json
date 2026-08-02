@@ -1,0 +1,37 @@
+{
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Java Full Stack Developer",
+      "company": "TCS",
+      "location": "Pune",
+      "salary": "₹6 LPA",
+      "description": "Develop and maintain Java Spring Boot and React applications."
+    },
+    {
+      "id": "2",
+      "title": "Frontend Developer",
+      "company": "Infosys",
+      "location": "Bengaluru",
+      "salary": "₹5.5 LPA",
+      "description": "Build responsive web applications using React.js and JavaScript."
+    },
+    {
+      "id": "3",
+      "title": "Backend Developer",
+      "company": "Wipro",
+      "location": "Hyderabad",
+      "salary": "₹7 LPA",
+      "description": "Develop REST APIs using Spring Boot and MySQL."
+    },
+    {
+      "id": "4",
+      "title": "Software Engineer",
+      "company": "Acc",
+      "location": "Mumbai",
+      "salary": "₹8 LPA",
+      "description": "Work on enterprise applications using Java and cloud technologies."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
