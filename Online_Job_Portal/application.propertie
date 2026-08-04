@@ -1,0 +1,103 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.7)
+
+2026-08-04T14:59:34.833+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.tka.MyNewProjectApplication          : Starting MyNewProjectApplication using Java 21.0.9 with PID 1220 (C:\JWorksoace\Batch426-SpringBoot Workspace\Online_Job_Portal\target\classes started by Admin in C:\JWorksoace\Batch426-SpringBoot Workspace\Online_Job_Portal)
+2026-08-04T14:59:34.840+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.tka.MyNewProjectApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-08-04T14:59:34.921+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-08-04T14:59:34.922+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-08-04T14:59:36.026+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-04T14:59:36.060+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 0 JPA repository interfaces.
+2026-08-04T14:59:36.865+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8085 (http)
+2026-08-04T14:59:36.892+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-04T14:59:36.893+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-04T14:59:36.955+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2032 ms
+2026-08-04T14:59:37.327+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-08-04T14:59:37.417+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.19.Final
+2026-08-04T14:59:38.113+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-04T14:59:38.148+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-04T14:59:38.579+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6f15dd95
+2026-08-04T14:59:38.582+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-04T14:59:38.652+05:30  WARN 1220 --- [MyNewProject] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-04T14:59:38.678+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/batch426?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: batch426/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-08-04T14:59:39.545+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-04T14:59:39.615+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-04T14:59:39.779+05:30  WARN 1220 --- [MyNewProject] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-04T14:59:40.376+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-08-04T14:59:40.481+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8085 (http) with context path '/'
+2026-08-04T14:59:40.491+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.tka.MyNewProjectApplication          : Started MyNewProjectApplication in 6.275 seconds (process running for 6.969)
+Application Started.....!
+2026-08-04T15:00:46.194+05:30  INFO 1220 --- [MyNewProject] [nio-8085-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-04T15:00:46.195+05:30  INFO 1220 --- [MyNewProject] [nio-8085-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-04T15:00:46.198+05:30  INFO 1220 --- [MyNewProject] [nio-8085-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-08-04T15:01:06.948+05:30  INFO 1220 --- [MyNewProject] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-08-04T15:01:06.959+05:30  INFO 1220 --- [MyNewProject] [       Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-04T15:01:06.977+05:30  INFO 1220 --- [MyNewProject] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-08-04T15:01:06.984+05:30  INFO 1220 --- [MyNewProject] [       Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-04T15:01:06.989+05:30  INFO 1220 --- [MyNewProject] [       Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-08-04T15:01:06.997+05:30  INFO 1220 --- [MyNewProject] [       Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.7)
+
+2026-08-04T15:01:07.085+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.tka.MyNewProjectApplication          : Starting MyNewProjectApplication using Java 21.0.9 with PID 1220 (C:\JWorksoace\Batch426-SpringBoot Workspace\Online_Job_Portal\target\classes started by Admin in C:\JWorksoace\Batch426-SpringBoot Workspace\Online_Job_Portal)
+2026-08-04T15:01:07.085+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.tka.MyNewProjectApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-08-04T15:01:07.346+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-04T15:01:07.351+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-08-04T15:01:07.503+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8085 (http)
+2026-08-04T15:01:07.504+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-04T15:01:07.504+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-04T15:01:07.533+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 444 ms
+2026-08-04T15:01:07.615+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-08-04T15:01:07.657+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-04T15:01:07.658+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-08-04T15:01:07.679+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@34c4b965
+2026-08-04T15:01:07.679+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-08-04T15:01:07.682+05:30  WARN 1220 --- [MyNewProject] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-04T15:01:07.684+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/batch426?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: batch426/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-08-04T15:01:07.730+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-04T15:01:07.753+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-04T15:01:07.809+05:30  WARN 1220 --- [MyNewProject] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-04T15:01:07.976+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-08-04T15:01:07.995+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8085 (http) with context path '/'
+2026-08-04T15:01:08.002+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] com.tka.MyNewProjectApplication          : Started MyNewProjectApplication in 0.945 seconds (process running for 94.479)
+2026-08-04T15:01:08.006+05:30  INFO 1220 --- [MyNewProject] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+Application Started.....!
+2026-08-04T15:01:18.889+05:30  INFO 1220 --- [MyNewProject] [nio-8085-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-04T15:01:18.891+05:30  INFO 1220 --- [MyNewProject] [nio-8085-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-04T15:01:18.897+05:30  INFO 1220 --- [MyNewProject] [nio-8085-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-08-04T15:04:23.033+05:30  WARN 1220 --- [MyNewProject] [nio-8085-exec-9] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for method parameter type int is not present]
