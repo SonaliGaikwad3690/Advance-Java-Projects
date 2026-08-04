@@ -1,0 +1,111 @@
+package com.tka.dao;
+
+import java.util.List;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.query.Query;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Repository;
+
+import com.tka.entity.Job;
+
+@Repository
+public class JobDao {
+
+    @Autowired
+    SessionFactory factory;
+
+    // Insert
+    public String insertData(Job j) {
+
+        Session ss = factory.openSession();
+        Transaction tr = ss.beginTransaction();
+
+        ss.persist(j);
+
+        tr.commit();
+        ss.close();
+
+        return "Data Inserted Successfully!";
+    }
+
+    // Delete
+    public String deleteData(int id) {
+
+        Session ss = factory.openSession();
+        Transaction tr = ss.beginTransaction();
+
+        Job j = ss.get(Job.class, id);
+
+        if (j == null) {
+            ss.close();
+            return "Data Not Found";
+        }
+
+        ss.remove(j);
+
+        tr.commit();
+        ss.close();
+
+        return "Data Deleted Successfully!";
+    }
+
+    // Update
+    public String updateData(Job j, int id) {
+
+        Session ss = factory.openSession();
+        Transaction tr = ss.beginTransaction();
+
+        Job j1 = ss.get(Job.class, id);
+
+        if (j1 == null) {
+            ss.close();
+            return "Data Not Found";
+        }
+
+        // Do NOT update ID
+        j1.setTitle(j.getTitle());
+        j1.setCompany(j.getCompany());
+        j1.setLocation(j.getLocation());
+        j1.setSalary(j.getSalary());
+        j1.setDescription(j.getDescription());
+
+        ss.merge(j1);
+
+        tr.commit();
+        ss.close();
+
+        return "Data Updated Successfully!";
+    }
+
+    // Get Single Record
+    public Job getSingleData(int id) {
+
+        Session ss = factory.openSession();
+
+        Job job = ss.get(Job.class, id);
+
+        ss.close();
+
+        return job;
+    }
+
+    // Get All Records
+    public List<Job> getAllData() {
+
+        Session ss = factory.openSession();
+
+        String hql = "from Job";
+
+        Query<Job> query = ss.createQuery(hql, Job.class);
+
+        List<Job> list = query.getResultList();
+
+        ss.close();
+
+        return list;
+    }
+
+}
