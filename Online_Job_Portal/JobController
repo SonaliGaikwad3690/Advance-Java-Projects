@@ -1,0 +1,43 @@
+package com.tka.controller;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.*;
+
+import com.tka.entity.Job;
+import com.tka.service.JobService;
+
+@RestController
+@RequestMapping("/jobs")
+@CrossOrigin("http://localhost:5178/")
+public class JobController {
+
+    @Autowired
+    JobService service;
+
+    @PostMapping("/register")
+    public String insertData(@RequestBody Job j) {
+        return service.insertData(j);
+    }
+
+    @DeleteMapping("/delete/{id}")
+    public String deleteData(@PathVariable int id) {
+        return service.deleteData(id);
+    }
+
+    @PutMapping("/update/{id}")
+    public String updateData(@RequestBody Job j, @PathVariable int id) {
+        return service.updateData(j, id);
+    }
+
+    @GetMapping("/getSingleData")
+    public Job getSingleData(@RequestParam int id) {
+        return service.getSingleData(id);
+    }
+
+    @GetMapping("/getAllData")
+    public List<Job> getAllData() {
+        return service.getAllData();
+    }
+}
