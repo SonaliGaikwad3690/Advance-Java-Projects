@@ -1,0 +1,69 @@
+{
+  "orders": [
+    {
+      "id": "GKcxBxtVC1E",
+      "customerName": "Rahul Sharma",
+      "foodItem": "Pizza",
+      "quantity": "2",
+      "totalPrice": "500",
+      "status": "Pending"
+    },
+    {
+      "id": "GKcxBxtVC23",
+      "customerName": "Priya Patil",
+      "foodItem": "Burger",
+      "quantity": "1",
+      "totalPrice": "200",
+      "status": "Delivered"
+    },
+    {
+      "id": "GKcxBxtVC1E",
+      "customerName": "Amit Kumar",
+      "foodItem": "Biryani",
+      "quantity": "3",
+      "totalPrice": "900",
+      "status": "Preparing"
+    },
+    {
+      "id": "GKcxBx1E634r",
+      "customerName": "Sneha Joshi",
+      "foodItem": "Pasta",
+      "quantity": "2",
+      "totalPrice": "600",
+      "status": "Out for Delivery"
+    },
+    {
+      "id": "GKcxBxtVC1E",
+      "customerName": "Soniya",
+      "foodItem": "Chicken Curry",
+      "quantity": "1",
+      "totalPrice": "90",
+      "status": "Delivered"
+    },
+    {
+      "id": "kIZgbuuJMFc",
+      "customerName": "Akshay Kadam",
+      "foodItem": "Pasta",
+      "quantity": "3",
+      "totalPrice": "250",
+      "status": "Pending"
+    },
+    {
+      "id": "khmdu4M_oDY",
+      "customerName": "Sakshi Patel",
+      "foodItem": "Pasta",
+      "quantity": "3",
+      "totalPrice": "250",
+      "status": "Pending"
+    },
+    {
+      "id": "ujmhrxaosoU",
+      "customerName": "Sonal Patel",
+      "foodItem": "Pasta",
+      "quantity": "3",
+      "totalPrice": "2",
+      "status": "s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
