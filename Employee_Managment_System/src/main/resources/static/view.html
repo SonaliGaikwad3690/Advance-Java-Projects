@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>View Employee</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+
+        <i class="fa-solid fa-users"></i>
+
+        EMS
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">
+
+            <i class="fa-solid fa-users"></i>
+
+            Employees
+
+        </a>
+
+        <a href="add.html">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Add Employee
+
+        </a>
+
+        <a href="inactive.html">
+
+            <i class="fa-solid fa-user-slash"></i>
+
+            Inactive
+
+        </a>
+
+    </nav>
+
+</header>
+
+
+<div class="view-wrapper">
+
+    <div class="view-card">
+
+        <div class="profile">
+
+            <div class="large-avatar"
+                 id="employeeAvatar">
+
+                --
+
+            </div>
+
+            <h2 id="employeeName">
+
+                Loading...
+
+            </h2>
+
+            <p id="employeeDepartment">
+
+                Loading...
+
+            </p>
+
+        </div>
+
+
+        <div class="details">
+
+            <div class="detail-box">
+
+                <span>Employee ID</span>
+
+                <strong id="employeeId">
+
+                    -
+
+                </strong>
+
+            </div>
+
+
+            <div class="detail-box">
+
+                <span>Name</span>
+
+                <strong id="employeeNameDetail">
+
+                    -
+
+                </strong>
+
+            </div>
+
+
+            <div class="detail-box">
+
+                <span>Department</span>
+
+                <strong id="employeeDepartmentDetail">
+
+                    -
+
+                </strong>
+
+            </div>
+
+
+            <div class="detail-box">
+
+                <span>Salary</span>
+
+                <strong>
+
+                    ₹ <span id="employeeSalary">-</span>
+
+                </strong>
+
+            </div>
+
+
+            <div class="detail-box">
+
+                <span>Status</span>
+
+                <strong id="employeeStatus">
+
+                    -
+
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="view-buttons">
+
+            <a href="index.html"
+               class="btn btn-cancel">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="employee.js"></script>
+
+<script>
+
+    const params =
+        new URLSearchParams(window.location.search);
+
+    const id = params.get("id");
+
+
+    async function loadViewEmployee() {
+
+        if (!id) {
+
+            alert("Employee ID is missing!");
+
+            window.location.href = "index.html";
+
+            return;
+        }
+
+
+        try {
+
+            const employee =
+                await getEmployee(id);
+
+
+            document.getElementById("employeeId")
+                .textContent = employee.id;
+
+
+            document.getElementById("employeeName")
+                .textContent = employee.name;
+
+
+            document.getElementById("employeeNameDetail")
+                .textContent = employee.name;
+
+
+            document.getElementById("employeeDepartment")
+                .textContent = employee.department;
+
+
+            document.getElementById("employeeDepartmentDetail")
+                .textContent = employee.department;
+
+
+            document.getElementById("employeeSalary")
+                .textContent =
+                Number(employee.salary).toLocaleString(
+                    "en-IN",
+                    {
+                        minimumFractionDigits: 2,
+                        maximumFractionDigits: 2
+                    }
+                );
+
+
+            const status =
+                Number(employee.status) === 1;
+
+
+            const statusElement =
+                document.getElementById("employeeStatus");
+
+
+            statusElement.textContent =
+                status ? "Active" : "Inactive";
+
+
+            statusElement.className =
+                status
+                    ? "status-text active-text"
+                    : "status-text inactive-text";
+
+
+            // Avatar initials
+
+            const names =
+                employee.name.trim().split(" ");
+
+
+            let initials =
+                names[0].charAt(0).toUpperCase();
+
+
+            if (names.length > 1) {
+
+                initials +=
+                    names[names.length - 1]
+                        .charAt(0)
+                        .toUpperCase();
+            }
+
+
+            document.getElementById("employeeAvatar")
+                .textContent = initials;
+
+        }
+
+        catch (error) {
+
+            console.error(error);
+
+            alert("Employee not found!");
+
+            window.location.href = "index.html";
+        }
+    }
+
+
+    loadViewEmployee();
+
+</script>
+
+</body>
+
+</html>
